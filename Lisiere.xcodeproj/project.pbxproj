@@ -1,0 +1,42 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+		A10000000000000000000005 /* Lisiere.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lisiere.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000006 /* LisiereTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LisiereTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000064 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		A10000000000000000000065 /* Input */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Input; sourceTree = "<group>"; };
+		A10000000000000000000066 /* Gestures */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Gestures; sourceTree = "<group>"; };
+		A10000000000000000000067 /* Actions */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Actions; sourceTree = "<group>"; };
+		A10000000000000000000068 /* HUD */ = {isa = PBXFileSystemSynchronizedRootGroup; path = HUD; sourceTree = "<group>"; };
+		A10000000000000000000069 /* Settings */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Settings; sourceTree = "<group>"; };
+		A1000000000000000000006A /* Onboarding */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Onboarding; sourceTree = "<group>"; };
+		A10000000000000000000078 /* LisiereTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = LisiereTests; sourceTree = "<group>"; };
+		A10000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000003, A10000000000000000000078, A10000000000000000000004,); sourceTree = "<group>"; };
+		A10000000000000000000003 = {isa = PBXGroup; children = (A10000000000000000000064, A10000000000000000000065, A10000000000000000000066, A10000000000000000000067, A10000000000000000000068, A10000000000000000000069, A1000000000000000000006A,); path = Lisiere; sourceTree = "<group>"; };
+		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000006,); name = Products; sourceTree = "<group>"; };
+		A100000000000000000000C8 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A100000000000000000000C9 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A100000000000000000000CA = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A100000000000000000000D2 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A100000000000000000000D3 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A100000000000000000000D4 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000012C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_WARN_UNUSED_VARIABLE = YES; SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lisiere/Input/MultitouchSupport.h"; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; MARKETING_VERSION = 0.1.0; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; }; name = Debug; };
+		A1000000000000000000012D /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_WARN_UNUSED_VARIABLE = YES; SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lisiere/Input/MultitouchSupport.h"; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; MARKETING_VERSION = 0.1.0; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+		A1000000000000000000012E = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000012C, A1000000000000000000012D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000136 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Lisiere; PRODUCT_BUNDLE_IDENTIFIER = local.lisiere.app; ENABLE_HARDENED_RUNTIME = YES; ENABLE_APP_SANDBOX = NO; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_CFBundleDisplayName = "Lisi\U00e8re"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; COMBINE_HIDPI_IMAGES = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; }; name = Debug; };
+		A10000000000000000000137 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Lisiere; PRODUCT_BUNDLE_IDENTIFIER = local.lisiere.app; ENABLE_HARDENED_RUNTIME = YES; ENABLE_APP_SANDBOX = NO; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_CFBundleDisplayName = "Lisi\U00e8re"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; COMBINE_HIDPI_IMAGES = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; }; name = Release; };
+		A10000000000000000000138 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000136, A10000000000000000000137,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000140 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = LisiereTests; PRODUCT_BUNDLE_IDENTIFIER = local.lisiere.tests; }; name = Debug; };
+		A10000000000000000000141 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = LisiereTests; PRODUCT_BUNDLE_IDENTIFIER = local.lisiere.tests; }; name = Release; };
+		A10000000000000000000142 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000140, A10000000000000000000141,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000007 /* Lisiere */ = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000138; buildPhases = (A100000000000000000000C8, A100000000000000000000C9, A100000000000000000000CA,); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000064, A10000000000000000000065, A10000000000000000000066, A10000000000000000000067, A10000000000000000000068, A10000000000000000000069, A1000000000000000000006A,); name = Lisiere; productName = Lisiere; productReference = A10000000000000000000005; productType = "com.apple.product-type.application"; };
+		A10000000000000000000008 /* LisiereTests */ = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000142; buildPhases = (A100000000000000000000D2, A100000000000000000000D3, A100000000000000000000D4,); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000065, A10000000000000000000066, A10000000000000000000067, A10000000000000000000068, A10000000000000000000069, A1000000000000000000006A, A10000000000000000000078,); name = LisiereTests; productName = LisiereTests; productReference = A10000000000000000000006; productType = "com.apple.product-type.bundle.unit-test"; };
+		A10000000000000000000001 = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; }; buildConfigurationList = A1000000000000000000012E; developmentRegion = fr; hasScannedForEncodings = 0; knownRegions = (fr, Base,); mainGroup = A10000000000000000000002; preferredProjectObjectVersion = 77; productRefGroup = A10000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000007, A10000000000000000000008,); };
+	};
+	rootObject = A10000000000000000000001;
+}
